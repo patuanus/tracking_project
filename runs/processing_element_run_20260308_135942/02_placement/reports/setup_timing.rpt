@@ -1,0 +1,38 @@
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : processing_element
+****************************************
+
+Startpoint: U_MAC/acc_reg_1 (rising edge-triggered flip-flop clocked by CLK_CORE)
+Endpoint: U_MAC/out_reg_1 (rising edge-triggered flip-flop clocked by CLK_CORE)
+Path Group: CLK_CORE
+Path Type: max
+
+Point                                    Incr       Path
+-----------------------------------------------------------
+clock CLK_CORE (rise_edge)               0.00       0.00
+clock network delay (ideal)              0.00       0.00
+U_MAC/acc_reg_1/CK (DFF_X1)              0.00       0.00 r
+U_MAC/acc_reg_1/Q (DFF_X1)               0.15       0.15 f
+U_MAC/add_1/U2/Z (ADD_X2)                0.20       0.35 f
+U_MAC/add_1/U3/Z (AND2_X1)               0.10       0.45 f
+U_MAC/out_reg_1/D (DFF_X1)               0.02       0.47 f
+data arrival time                                   0.47
+
+clock CLK_CORE (rise_edge)               1.00       1.00
+clock network delay (ideal)              0.00       1.00
+clock uncertainty                       -0.05       0.95
+U_MAC/out_reg_1/CK (DFF_X1)              0.00       0.95 r
+library setup time                      -0.03       0.92
+data required time                                  0.92
+-----------------------------------------------------------
+data required time                                  0.92
+data arrival time                                  -0.47
+-----------------------------------------------------------
+slack (VIOLATED)                                   -0.199
+
+Total Negative Slack : -15.72
+Max Capacitance Violations : 20

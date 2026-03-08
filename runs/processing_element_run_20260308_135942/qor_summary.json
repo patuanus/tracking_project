@@ -1,0 +1,169 @@
+{
+    "01_floorplan": {
+        "timestamp": "2026-03-08 15:09:09",
+        "timing": {
+            "wns": -0.199,
+            "tns": -15.72,
+            "status": "FAIL",
+            "cp": {
+                "start": "U_MAC/acc_reg_1",
+                "end": "U_MAC/out_reg_1",
+                "cells": [
+                    {
+                        "inst": "U_MAC/acc_reg_1",
+                        "ref": "DFF_X1"
+                    },
+                    {
+                        "inst": "U_MAC/add_1/U2",
+                        "ref": "ADD_X2"
+                    },
+                    {
+                        "inst": "U_MAC/add_1/U3",
+                        "ref": "AND2_X1"
+                    },
+                    {
+                        "inst": "U_MAC/out_reg_1",
+                        "ref": "DFF_X1"
+                    }
+                ]
+            }
+        },
+        "qor": {
+            "max_cap": 0,
+            "max_tran": 0
+        },
+        "global": {
+            "setup": {
+                "wns": -1.157,
+                "tns": -10.173,
+                "num": 22
+            },
+            "hold": {
+                "wns": -0.437,
+                "tns": -12.632,
+                "num": 100
+            }
+        }
+    },
+    "02_placement": {
+        "timestamp": "2026-03-08 15:14:05",
+        "timing": {
+            "wns": -0.199,
+            "tns": -15.72,
+            "status": "FAIL",
+            "cp": {
+                "start": "U_MAC/acc_reg_1",
+                "end": "U_MAC/out_reg_1",
+                "cells": [
+                    {
+                        "inst": "U_MAC/acc_reg_1",
+                        "ref": "DFF_X1"
+                    },
+                    {
+                        "inst": "U_MAC/add_1/U2",
+                        "ref": "ADD_X2"
+                    },
+                    {
+                        "inst": "U_MAC/add_1/U3",
+                        "ref": "AND2_X1"
+                    },
+                    {
+                        "inst": "U_MAC/out_reg_1",
+                        "ref": "DFF_X1"
+                    }
+                ]
+            }
+        },
+        "qor": {
+            "max_cap": 0,
+            "max_tran": 0
+        },
+        "global": {
+            "setup": {
+                "wns": -1.157,
+                "tns": -10.173,
+                "num": 22
+            },
+            "hold": {
+                "wns": -0.437,
+                "tns": -12.632,
+                "num": 100
+            }
+        }
+    },
+    "03_cts": {
+        "timestamp": "2026-03-08 15:14:23",
+        "timing": {
+            "wns": -0.199,
+            "tns": -15.72,
+            "status": "FAIL",
+            "cp": {
+                "start": "U_MAC/acc_reg_1",
+                "end": "U_MAC/out_reg_1",
+                "cells": [
+                    {
+                        "inst": "U_MAC/acc_reg_1",
+                        "ref": "DFF_X1"
+                    },
+                    {
+                        "inst": "U_MAC/add_1/U2",
+                        "ref": "ADD_X2"
+                    },
+                    {
+                        "inst": "U_MAC/add_1/U3",
+                        "ref": "AND2_X1"
+                    },
+                    {
+                        "inst": "U_MAC/out_reg_1",
+                        "ref": "DFF_X1"
+                    }
+                ]
+            }
+        },
+        "qor": {
+            "max_cap": 0,
+            "max_tran": 0
+        },
+        "global": {
+            "setup": {
+                "wns": -1.157,
+                "tns": -10.173,
+                "num": 22
+            },
+            "hold": {
+                "wns": -0.437,
+                "tns": -12.632,
+                "num": 100
+            }
+        }
+    },
+    "04_routing": {
+        "timestamp": "2026-03-08 13:59:45",
+        "timing": {
+            "wns": -0.103,
+            "tns": -7.83,
+            "status": "FAIL",
+            "cp": {
+                "start": "N/A",
+                "end": "N/A",
+                "cells": []
+            }
+        },
+        "qor": {
+            "max_cap": 0,
+            "max_tran": 0
+        },
+        "global": {
+            "setup": {
+                "wns": "N/A",
+                "tns": "N/A",
+                "num": 0
+            },
+            "hold": {
+                "wns": "N/A",
+                "tns": "N/A",
+                "num": 0
+            }
+        }
+    }
+}

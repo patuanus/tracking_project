@@ -1,0 +1,5 @@
+Stage,Report_Time,Setup_WNS,Setup_TNS,Setup_Vios,Hold_WNS,Hold_TNS,Hold_Vios,Max_Cap,Status,Startpoint,Endpoint
+01_floorplan,2026-03-08 15:09:09,-1.157,-10.173,22,-0.437,-12.632,100,0,FAIL,U_MAC/acc_reg_1,U_MAC/out_reg_1
+02_placement,2026-03-08 15:14:05,-1.157,-10.173,22,-0.437,-12.632,100,0,FAIL,U_MAC/acc_reg_1,U_MAC/out_reg_1
+03_cts,2026-03-08 15:14:23,-1.157,-10.173,22,-0.437,-12.632,100,0,FAIL,U_MAC/acc_reg_1,U_MAC/out_reg_1
+04_routing,2026-03-08 13:59:45,N/A,N/A,0,N/A,N/A,0,0,FAIL,N/A,N/A

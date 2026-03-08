@@ -1,0 +1,5 @@
+Stage,Report_Time,WNS,TNS,Max_Cap_Vios,Status,Startpoint,Endpoint
+01_floorplan,2026-03-08 13:59:42,-0.199,-15.72,20,FAIL,N/A,N/A
+02_placement,2026-03-08 13:59:43,-0.083,-1.58,46,FAIL,N/A,N/A
+03_cts,2026-03-08 13:59:44,-0.011,-0.99,44,FAIL,N/A,N/A
+04_routing,2026-03-08 13:59:45,-0.103,-7.83,31,FAIL,N/A,N/A

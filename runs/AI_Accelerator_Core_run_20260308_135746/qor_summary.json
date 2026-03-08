@@ -1,0 +1,12 @@
+{
+    "02_placement": {
+        "timestamp": "2026-03-08 13:57:46",
+        "results": {
+            "wns": -0.15,
+            "tns": -45.2,
+            "max_cap_violations": 12,
+            "max_tran_violations": 0,
+            "status": "FAIL"
+        }
+    }
+}
